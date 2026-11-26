@@ -31,6 +31,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Nashmi · نشمي**](https://github.com/haithamaloufee/Nashmi) 🥇 | Arabic RTL civic-participation platform linking citizens, parties and the Independent Election Commission — team project, 1st place South Region — [live](https://nashmi-three.vercel.app) | Next.js · TypeScript · MongoDB · Tailwind |
 | [**Macaron · ماكرون**](https://github.com/nawalAlrfoo/macaron) | Bilingual pastel chat app for learning & Q&A groups — [live](https://macaron.nawal.pro) | React · TypeScript · Tailwind · Firebase |
 | [**Silsila · سلسلة**](https://github.com/nawalAlrfoo/Silsila) | Header-only C++11 data-structures library (linked list, stack, queue) | C++ |
 | [**LP Solver**](https://github.com/nawalAlrfoo/lp-solver) | Linear-programming solver: graphical, simplex, standard form, dual — [live](https://lp.nawal.pro) | JavaScript |

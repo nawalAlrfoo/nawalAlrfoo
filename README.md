@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:8b5cf6&height=170&section=header&text=Nawal%20Alrfoo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20Developer%20%26%20UI%2FUX%20Designer&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:8b5cf6&height=170&section=header&text=Nawal%20Alrfoo&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Junior%20Developer%20and%20UI%20UX%20Designer&descAlignY=58" width="100%"/>
 
 <p align="center">
   <b>Hi, I'm Nawal 🪽</b> — a final-year <b>Smart Devices Computing</b> student at <b>Tafila Technical University</b>, Jordan.<br/>
